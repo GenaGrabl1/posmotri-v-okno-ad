@@ -5,7 +5,6 @@
 }
 
 html {
-
   min-inline-size: 320px;
   block-size: 100%;
 }
@@ -32,7 +31,6 @@ ul {
   display: flex;
   min-inline-size: 320px;
   min-block-size: 100vh;
-  min-block-size: 100dvh;
   padding: 0 30px;
   align-items: center;
   justify-content: center;
@@ -234,7 +232,7 @@ ul {
 .content__details {
   display: flex;
   min-inline-size: 0;
-  min-block-size: 534px;
+  block-size: 534px;
   flex: 0 1 399px;
   flex-direction: column;
   gap: 26px;
@@ -256,8 +254,8 @@ ul {
 .content__list-container {
   position: relative;
   display: flex;
-  min-block-size: 0;
-  flex: 1 1 auto;
+  block-size: 306px;
+  flex: 0 0 306px;
   flex-direction: column;
   gap: 30px;
   overflow: auto;
@@ -361,8 +359,13 @@ ul {
   }
 
   .content__details {
-    min-block-size: 0;
+    block-size: auto;
     flex-basis: auto;
+  }
+
+  .content__list-container {
+    block-size: min(306px, 60vh);
+    flex-basis: min(306px, 60vh);
   }
 
   .title {
